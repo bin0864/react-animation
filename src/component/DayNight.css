@@ -1,0 +1,25 @@
+.day-night {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000;
+  gap: 40px;
+}
+
+.day-night h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}
+
+.day-night .space {
+  display: block;
+  width: 150px;
+  height: 150px;
+  cursor: pointer;
+}
