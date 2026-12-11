@@ -1,0 +1,12 @@
+.tag-rain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.tag-rain .scene canvas {
+    display: block;
+    border: 1px solid #ddd;
+    cursor: grab;
+}
