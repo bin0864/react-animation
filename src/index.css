@@ -1,11 +1,66 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* src/App.css — 공통 스타일만 (섹션별 스타일은 components/ 안 CSS 파일에) */
+* { margin: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  background: #111;
+  color: #fff;
 }
+
 section {
   height: 100vh;
+  height: 100svh;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero {
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero h1 {
+    font-size: 64px;
+}
+
+.hero p {
+    color: #aaa;
+    padding: 0 20px;
+    text-align: center;
+}
+
+
+.slide {
+    justify-content: flex-start;
+    background: #ff98a2;
+    color: #111;
+    overflow: hidden;
+    /* 긴 글자가 화면 밖으로 나가도 가로 스크롤 안 생기게 */
+}
+
+/* 글자가 화면보다 길어야 옆으로 지나가는 게 보여요 */
+.slide-text {
+    font-size: 16vw;
+    white-space: nowrap;
+    /* 한 줄로! */
+    padding-left: 10vw;
+}
+
+.zoom {
+    background: #111;
+}
+
+.zoom-card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+}
+
+.zoom-card h2 {
+    font-size: 8vw;
 }
